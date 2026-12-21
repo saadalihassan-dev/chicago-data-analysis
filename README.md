@@ -105,7 +105,6 @@ tests/test_cleaning.py pytest suite on a hand-built fixture
 data/                  committed CSV (re-fetchable)
 outputs/               result tables, findings.md, cps.db (regenerated)
 figures/               charts
-LEARN.md               pandas + SQL walkthrough and interview prep
 ```
 
 ## Limitations
